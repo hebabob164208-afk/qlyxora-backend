@@ -1,0 +1,13 @@
+{
+  "name": "qlyxora-demo-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Qlyxora demo backend - synthetic tasks and fake points only",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
